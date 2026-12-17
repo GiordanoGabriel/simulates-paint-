@@ -1,0 +1,31 @@
+// Tailwind CSS + variáveis de tema claro/escuro
+
+@import "tailwindcss";
+
+:root {
+  --bg: #eceef0;
+  --panel: #ffffff;
+  --ink: #1b2430;
+  --mute: #5d6875;
+  --line: #d4d9de;
+  --btn: #1b2430;
+  --btnt: #ffffff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14181d;
+    --panel: #1d232b;
+    --ink: #eef1f4;
+    --mute: #9aa5b1;
+    --line: #333c47;
+    --btn: #eef1f4;
+    --btnt: #14181d;
+    color-scheme: dark;
+  }
+}
+
+@theme inline {
+  --font-sans: var(--font-sans), system-ui, sans-serif;
+  --font-display: var(--font-display), system-ui, sans-serif;
+}
