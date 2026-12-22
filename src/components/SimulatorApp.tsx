@@ -24,7 +24,7 @@ export function SimulatorApp() {
   const simulator = useColorSimulator(selectedColor);
 
   return (
-    <main className="max-w-[1200px] mx-auto px-5 pt-3.5 pb-10 grid grid-cols-1 min-[860px]:grid-cols-[minmax(0,1.5fr)_minmax(300px,1fr)] gap-[18px]">
+    <main className="max-w-300 mx-auto px-5 pt-3.5 pb-10 grid grid-cols-1 min-[860px]:grid-cols-[minmax(0,1.5fr)_minmax(300px,1fr)] gap-4.5">
       <CanvasStage
         canvasRef={simulator.canvasRef}
         hasImage={simulator.hasImage}
@@ -44,7 +44,7 @@ export function SimulatorApp() {
 
       <aside
         aria-label="Catálogo"
-        className="bg-[var(--panel)] border border-[var(--line)] rounded-[10px] p-4"
+        className="bg-(--panel) border border-(--line) rounded-[10px] p-4"
       >
         <ColorCatalog
           colors={filteredColors}

@@ -29,7 +29,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="pt-BR" className={`${bricolage.variable} ${dmSans.variable}`}>
-      <body className="bg-[var(--bg)] text-[var(--ink)] font-sans antialiased min-h-screen">
+      <body className="bg-(--bg) text-(--ink) font-sans antialiased min-h-screen">
         {children}
       </body>
     </html>

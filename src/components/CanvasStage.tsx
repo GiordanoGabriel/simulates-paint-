@@ -42,18 +42,18 @@ export function CanvasStage({
   return (
     <section
       aria-label="Ambiente"
-      className="bg-[var(--panel)] border border-[var(--line)] rounded-[10px] p-4"
+      className="bg-(--panel) border border-(--line) rounded-[10px] p-4"
     >
-      <div className="relative min-h-[260px] flex items-center justify-center bg-[var(--bg)] rounded-lg overflow-hidden">
+      <div className="relative min-h-65 flex items-center justify-center bg-(--bg) rounded-lg overflow-hidden">
         {!hasImage && (
-          <div className="text-center p-7 text-[var(--mute)]">
+          <div className="text-center p-7 text-(--mute)">
             <p className="mb-3">
-              <b className="text-[var(--ink)]">Comece com a foto do ambiente</b>
+              <b className="text-(--ink)">Comece com a foto do ambiente</b>
               <br />
               Tire uma foto de frente para a parede, com boa luz.
             </p>
             <div className="flex flex-wrap gap-2 justify-center">
-              <label className="font-semibold text-sm px-3 py-2 rounded-lg bg-[var(--btn)] text-[var(--btnt)] border border-[var(--btn)] cursor-pointer">
+              <label className="font-semibold text-sm px-3 py-2 rounded-lg bg-(--btn) text-(--btnt) border border-(--btn) cursor-pointer">
                 Enviar foto
                 <input
                   type="file"
@@ -65,7 +65,7 @@ export function CanvasStage({
               <button
                 type="button"
                 onClick={onLoadDemo}
-                className="font-semibold text-sm px-3 py-2 rounded-lg bg-[var(--panel)] text-[var(--ink)] border border-[var(--line)] cursor-pointer"
+                className="font-semibold text-sm px-3 py-2 rounded-lg bg-(--panel) text-(--ink) border border-(--line) cursor-pointer"
               >
                 Usar ambiente de exemplo
               </button>

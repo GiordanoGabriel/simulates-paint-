@@ -28,14 +28,14 @@ export function ColorCatalog({
     <div>
       <div className="flex items-center gap-3 mb-3">
         <span
-          className="w-11 h-11 rounded-lg border border-[var(--line)] shrink-0"
+          className="w-11 h-11 rounded-lg border border-(--line) shrink-0"
           style={{ backgroundColor: selectedColor?.hex ?? "var(--line)" }}
         />
         <div>
           <b className="block font-display text-[17px]">
             {selectedColor ? selectedColor.name : "Nenhuma cor escolhida"}
           </b>
-          <span className="text-[var(--mute)] text-[13px]">
+          <span className="text-(--mute) text-[13px]">
             {selectedColor
               ? `Código ${selectedColor.code}`
               : "Escolha uma cor abaixo"}
@@ -54,7 +54,7 @@ export function ColorCatalog({
             type="button"
             aria-pressed={familyFilter === family}
             onClick={() => onFilterChange(family)}
-            className="px-2.5 py-1 text-sm font-medium rounded-lg border border-[var(--line)] bg-[var(--panel)] text-[var(--ink)] cursor-pointer aria-pressed:outline-2 aria-pressed:outline-[var(--ink)]"
+            className="px-2.5 py-1 text-sm font-medium rounded-lg border border-(--line) bg-(--panel) text-(--ink) cursor-pointer aria-pressed:outline-2 aria-pressed:outline-(--ink)"
           >
             {family}
           </button>
@@ -78,7 +78,7 @@ export function ColorCatalog({
                   onSelectColor(color);
                 }
               }}
-              className="relative border border-[var(--line)] rounded-lg overflow-hidden bg-[var(--panel)] cursor-pointer text-left aria-pressed:outline-[3px] aria-pressed:outline-[var(--ink)] aria-pressed:outline-offset-1"
+              className="relative border border-(--line) rounded-lg overflow-hidden bg-(--panel) cursor-pointer text-left aria-pressed:outline-[3px] aria-pressed:outline-(--ink) aria-pressed:outline-offset-1"
             >
               <span
                 className="block h-16"
@@ -86,7 +86,7 @@ export function ColorCatalog({
               />
               <span className="block px-2 py-1.5 text-xs leading-tight font-medium">
                 {color.name}
-                <small className="block text-[var(--mute)] font-normal">
+                <small className="block text-(--mute) font-normal">
                   {color.code}
                 </small>
               </span>
@@ -97,7 +97,7 @@ export function ColorCatalog({
                   e.stopPropagation();
                   onToggleFavorite(color.id);
                 }}
-                className="absolute top-1 right-1 w-[26px] h-[26px] rounded-full bg-white/80 text-[#222] text-[15px] leading-[26px] text-center cursor-pointer"
+                className="absolute top-1 right-1 w-6.5 h-6.5 rounded-full bg-white/80 text-[#222] text-[15px] leading-6.5 text-center cursor-pointer"
               >
                 {fav ? "♥" : "♡"}
               </button>
